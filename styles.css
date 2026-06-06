@@ -1,0 +1,11 @@
+body {margin:0;font-family:'Plus Jakarta Sans',sans-serif;}
+[data-theme="dark"]{--bg:#08080F;--bg2:#0d0a18;--text:#ccc4de;--strong:#eee8ff;--pink:#F020B0;--border:rgba(255,255,255,0.07);}
+[data-theme="light"]{--bg:#F7F4EE;--bg2:#EDE9E0;--text:#2a2030;--strong:#1a1025;--pink:#C2008E;--border:rgba(0,0,0,0.1);}
+body{background:var(--bg);color:var(--text);}
+.nav{display:flex;justify-content:space-between;padding:20px;border-bottom:1px solid var(--border);}
+.hero{text-align:center;padding:80px;}
+.hero h1{font-family:'DM Serif Display';color:var(--strong);}
+.blog-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;padding:40px;}
+.card{padding:20px;background:var(--bg2);border:1px solid var(--border);cursor:pointer;}
+.article-wrap{max-width:800px;margin:auto;padding:40px;}
+.pull-quote{border-left:3px solid var(--pink);padding:16px;margin:20px 0;}
